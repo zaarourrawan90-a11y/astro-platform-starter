@@ -1,0 +1,14 @@
+const channel = client.channels.cache.get("ID_DU_SALON");
+
+channel.send({
+  embeds: [{
+    title: "Nouvelle réservation VIP",
+    color: 0xFFD700,
+    fields: [
+      { name: "Nom RP", value: name },
+      { name: "Personnes", value: people },
+      { name: "Jour", value: day },
+      { name: "Type", value: type }
+    ]
+  }]
+});
